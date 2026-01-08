@@ -24,7 +24,7 @@ See here: [[A First SIG Application]]
 
 Snapshots of some example programs included in the /examples folder:
 
-![exampleapps.png](https://bitbucket.org/repo/BgxAbjL/images/4117516842-exampleapps.png)
+[[/images/exampleapps.png|example apps]]
 
 ## References
 [FK19] **Optimal Path Maps on the GPU**, R. Farias and M. Kallmann, IEEE Transactions on Visualization and Computer Graphics (TVCG), 2019.

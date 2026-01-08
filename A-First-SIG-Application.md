@@ -28,7 +28,7 @@ int main ( int argc, char** argv )
 ```
 The code above produces:
 
-![firstapp-s.png](https://bitbucket.org/repo/BgxAbjL/images/3037499781-firstapp-s.png)
+[[/images/firstapp.png|first app]]
 
 ## Starting a Project with SIG
 

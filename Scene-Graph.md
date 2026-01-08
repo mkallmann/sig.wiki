@@ -123,6 +123,6 @@ void MyViewer::build_scene ()
 
 The difference between placing new shape instances in each group or sharing a single instance is illustrated in the diagram below:
 
-![nodesharing.png](https://bitbucket.org/repo/BgxAbjL/images/2803056910-nodesharing.png)
+[[/images/nodesharing.png|node sharing]]
 
 (T=Transformation node, M=Model node, Mtl=Material node)

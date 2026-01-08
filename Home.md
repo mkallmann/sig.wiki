@@ -20,7 +20,7 @@ See here: [[A First SIG Application]]
 [[Scene Graph]]  
 [[Skeletons and Motions]]  
 
-All pages [here](https://bitbucket.org/mkallmann/sig/wiki/browse/). See also: [SIG Forum](https://sigdev.boardhost.com/)
+All pages [here](https://github.org/mkallmann/sig/wiki/browse/). 
 
 ## Example Programs
 
